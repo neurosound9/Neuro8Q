@@ -1,5 +1,6 @@
-# Neuro8Q
 
+# Neuro8Q
+<img width="1097" height="652" alt="Neuro8Q-screenshot" src="https://github.com/user-attachments/assets/01aad531-7d54-4866-aac5-b6f357495a6c" />
 A personal 8-band parametric equalizer (VST3, Windows 64-bit) with an interactive curve and spectrum analyzer. Part of the Neuro plugin suite: a transparent signal path for mixing and mastering. Free, non-commercial.
 
 ## Features
