@@ -19,3 +19,4 @@ A personal 8-band parametric equalizer (VST3, Windows 64-bit) with an interactiv
 ## Status
 - Windows 64-bit, VST3
 - Early release (v0.1.0): feedback is welcome in [Issues](../../issues)
+- Native AAX for Pro Tools is planned.
