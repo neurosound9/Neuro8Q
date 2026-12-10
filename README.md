@@ -16,9 +16,6 @@ A personal 8-band parametric equalizer (VST3, Windows 64-bit) with an interactiv
 - Delete a band with the x button, right-click, or the Delete key.
 - Double-click a knob to reset it, click a number to type a value.
 
-## Download
-Get the latest build from the [Releases](../../releases) page. Unzip it and copy `Neuro8Q.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 - Windows 64-bit, VST3
 - Native AAX for Pro Tools is planned (needs Avid developer signing)
