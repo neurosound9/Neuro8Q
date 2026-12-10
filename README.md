@@ -1,7 +1,7 @@
 
 # Neuro8Q
 <img width="1097" height="652" alt="Neuro8Q-screenshot" src="https://github.com/user-attachments/assets/01aad531-7d54-4866-aac5-b6f357495a6c" />
-A personal 8-band parametric equalizer (VST3, Windows 64-bit) with an interactive curve and spectrum analyzer. Part of the Neuro plugin suite: a transparent signal path for mixing and mastering. Free, non-commercial.
+A personal 8-band parametric equalizer (VST3, Windows 64-bit) with an interactive curve and spectrum analyzer. Part of the Neuro Audio plugin suite: a transparent signal path for mixing and mastering.
 
 ## Features
 - **8 bands** with an interactive curve and spectrum analyzer (Off / Pre / Post)
@@ -23,8 +23,3 @@ Get the latest build from the [Releases](../../releases) page. Unzip it and copy
 - Windows 64-bit, VST3
 - Native AAX for Pro Tools is planned (needs Avid developer signing)
 - Early release (v0.1.0): feedback is welcome in [Issues](../../issues)
-
-## License
-Free to use, no warranty. See `LICENSE.txt` in the download. Built with JUCE and the VST3 SDK.
-
-More plugins: [neurosound9](https://github.com/neurosound9)
